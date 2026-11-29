@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อสินค้า — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">BODY SCENT</a>
+      <nav class="site-nav" aria-label="เมนูหลัก">
+        <a href="index.html#moods">อารมณ์</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="section">
+    <div class="container">
+      <div class="form-wrap">
+        <div class="section-head">
+          <h1 class="title-rule">สั่งซื้อสินค้า</h1>
+          <p>กรอกข้อมูลด้านล่าง เราจะติดต่อกลับเพื่อยืนยันคำสั่งซื้อและแจ้งรายละเอียดการชำระเงิน</p>
+        </div>
+
+        <form id="orderForm">
+          <div class="form-field">
+            <label for="customerName">ชื่อลูกค้า</label>
+            <input type="text" id="customerName" name="customerName" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact">เบอร์โทร / Line</label>
+            <input type="text" id="contact" name="contact" autocomplete="tel" required>
+          </div>
+
+          <div class="form-field">
+            <label for="items">รายการสินค้า</label>
+            <input type="text" id="items" name="items" required>
+          </div>
+
+          <div class="form-field">
+            <label for="total">จำนวนเงินรวม (บาท)</label>
+            <input type="text" id="total" name="total" inputmode="numeric" required>
+          </div>
+
+          <div class="form-field">
+            <label for="note">หมายเหตุ</label>
+            <textarea id="note" name="note" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn">ยืนยันสั่งซื้อ</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p style="margin-inline:auto;">© Body Scent</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
